@@ -1,0 +1,21 @@
+# Renomeie este arquivo para .gitignore
+node_modules
+dist
+
+# Segredos e variáveis locais (nunca versionar)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# ATENÇÃO: power.config.json e .power/ NÃO entram aqui — eles DEVEM ser
+# versionados, senão um novo "pa app init" cria um app duplicado.
+# Só lembre que eles contêm o ID do ambiente: se o repositório for público,
+# esse ID fica visível.

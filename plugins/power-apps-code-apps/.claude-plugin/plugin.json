@@ -1,0 +1,9 @@
+{
+  "name": "power-apps-code-apps",
+  "displayName": "Power Apps Code Apps",
+  "version": "1.0.0",
+  "description": "Adapta e publica sites/web apps (HTML/JS, React, Vue) como Power Apps Code Apps com a CLI pa, Vite, Dataverse, SQL e SharePoint, incluindo a preparação da máquina (Node.js, Git, CLI, proxy corporativo) e o teste local com pa app run.",
+  "author": { "name": "Marcelo Matheus de Almeida" },
+  "license": "MIT",
+  "keywords": ["power-apps", "power-platform", "code-apps", "dataverse", "vite", "sharepoint", "sql"]
+}

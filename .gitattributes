@@ -1,0 +1,11 @@
+* text=auto
+
+# PowerShell: sempre CRLF no checkout. O BOM e conteudo do arquivo e nao
+# e afetado por esta regra; sem ele o PowerShell 5.1 quebra nos acentos.
+*.ps1 text eol=crlf
+
+# Scripts POSIX: sempre LF, senao o bash quebra no \r do shebang.
+*.sh  text eol=lf
+
+*.png binary
+*.zip binary

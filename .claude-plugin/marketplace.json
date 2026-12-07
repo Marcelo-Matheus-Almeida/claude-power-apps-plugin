@@ -1,0 +1,15 @@
+{
+  "name": "power-apps-tools",
+  "description": "Ferramentas para adaptar e publicar web apps como Power Apps Code Apps.",
+  "owner": { "name": "Marcelo Matheus de Almeida" },
+  "plugins": [
+    {
+      "name": "power-apps-code-apps",
+      "source": "./plugins/power-apps-code-apps",
+      "version": "1.0.0",
+      "description": "Adapta e publica sites/web apps como Power Apps Code Apps (CLI pa, Vite, Dataverse, SQL, SharePoint), incluindo preparar a máquina e testar com pa app run.",
+      "category": "development",
+      "tags": ["power-apps", "power-platform", "code-apps", "dataverse", "sharepoint", "sql"]
+    }
+  ]
+}

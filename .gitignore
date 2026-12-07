@@ -1,0 +1,14 @@
+# OneDrive / Windows
+desktop.ini
+Thumbs.db
+
+# macOS
+.DS_Store
+
+# Editores
+.vs/
+.idea/
+*.swp
+
+# Node (caso alguem rode os templates dentro do repo)
+node_modules/
